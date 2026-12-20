@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:bks10-product:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "425d66aa32a00998b2ace6764f3ab1f4656e4747",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Product.lean#L569"
+      },
+      "lineage": "collected:bks10-product:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bks10-product",
+      "scope": "in_scope",
+      "statement": "For every pattern of the form \\eqref{chain},\n\\(a_1=1\\) and \\(a_2=(u+1)\\binom{2t+2}{t}\\).\nFor \\(j\\ge3\\), set \\(N=(j-2)d+t+1-u\\). Then\n\\begin{equation}\n \\frac{a_j}{a_{j-1}}=\\sum_{r=0}^u\\binom{N+t+1+r}{t}\n =\\binom{N+t+u+2}{t+1}-\\binom{N+t+1}{t+1}.\n\\end{equation}\nIn particular the factor is a polynomial in \\(j\\) of degree \\(t\\)\nwith leading coefficient \\((u+1)d^t/t!\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts",
+      "toolchain": null,
+      "version": 2,
+      "work": "bks10-product"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:bks10-product:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "425d66aa32a00998b2ace6764f3ab1f4656e4747",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Product.lean#L569"
+      },
+      "lineage": "collected:bks10-product:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bks10-product",
+      "scope": "in_scope",
+      "statement": "For \\(u=1,\\ t=2\\) and all \\(v\\ge0\\), we have\n\\(a_j=30\\prod_{i=3}^j((i-2)d+5)^2\\) for \\(j\\ge2\\), including the empty\nproduct. For \\(135289467\\) the successive factor for \\(j\\ge3\\) is\n\\[\n (6j-7)^2=121\\binom{j-3}{0}+168\\binom{j-3}{1}+72\\binom{j-3}{2}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts",
+      "toolchain": null,
+      "version": 2,
+      "work": "bks10-product"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:bks10-product:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "425d66aa32a00998b2ace6764f3ab1f4656e4747",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Product.lean#L569"
+      },
+      "lineage": "collected:bks10-product:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bks10-product",
+      "scope": "in_scope",
+      "statement": "For \\(t=0\\) we have \\(a_j=(u+1)^{j-1}\\).\nFor every \\(t\\) and \\(j\\ge3\\) the poset has a separator if and only if\n\\(u>0\\). Here a separator is comparable to all positions and has\na nonchain on each side \\cite[\\S7, item~5, p.~47]{bks}.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts",
+      "toolchain": null,
+      "version": 2,
+      "work": "bks10-product"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:bks10-product:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "425d66aa32a00998b2ace6764f3ab1f4656e4747",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Product.lean#L569"
+      },
+      "lineage": "collected:bks10-product:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bks10-product",
+      "scope": "in_scope",
+      "statement": "Suppose \\(u=1,\\ t=2\\). The sequence \\((a_{n+1})_{n\\ge0}\\) has no\nrepresenting positive measure on \\(\\mathbb R\\).\nThe normalized tail \\((a_{n+2}/30)_{n\\ge0}\\) consists of the moments of\n\\(d^2XY\\) for independent unit-rate gamma variables of shape \\(1+5/d\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts",
+      "toolchain": null,
+      "version": 2,
+      "work": "bks10-product"
+    }
+  ]
+}

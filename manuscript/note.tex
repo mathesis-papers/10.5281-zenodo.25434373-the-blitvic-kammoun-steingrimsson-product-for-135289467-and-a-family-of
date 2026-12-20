@@ -1,0 +1,224 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The Blitvic--Kammoun--Steingrimsson product for 135289467 and a family of packing counts},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Permutation pattern packings; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The Blitvi\'c--Kammoun--Steingr\'\i msson product\\for \(135289467\) and a family of packing counts}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove the product formula reported from data by Blitvi\'c, Kammoun and
+Steingr\'\i msson \cite[\S7, item~10, p.~49, arXiv:2610.29846v1]{bks}
+by counting two shuffles that give the factor \((6j-7)^2\) for \(j\ge3\)
+in overlap-three packings of \(135289467\).
+Three gap lengths give a family of polynomial factors.
+In the square case, deleting the first count is necessary and sufficient
+for a moment representation on the real line.
+\end{abstract}
+
+\section{A product from three gaps}
+Fix a pattern of length \(K\) with increasing first and last triples.
+Write \(d=K-3\). Let \(a_j\) count permutations of length \(jd+3\)
+whose windows of length \(K\) starting at \(1,1+d,\ldots,1+(j-1)d\)
+have this pattern, for \(j\ge1\). Other occurrences are allowed
+\cite[Definition~2.6 and Remark~2.7, p.~7]{bks}.
+Each window orders its positions by increasing value. The resulting
+partial order is the packing poset. Its linear extensions count the
+permutations because we can assign the values in order
+\cite[Theorem~5.3, p.~24]{bks}.
+
+Blitvi\'c, Kammoun and Steingr\'\i msson give a general recursion
+\cite[Theorem~4.7]{bks} and ask for simple counts in terms of the gaps
+between successive prefix and suffix ranks \cite[pp.~36, 47, \S7, item~3]{bks}.
+We treat a family in which the first suffix rank falls between the
+second and third prefix ranks. This crossing distinguishes it from the
+separated ranks in \cite[Theorem~4.1, pp.~5--6]{schubr}.
+
+Call the first three positions \(A,B,C\) and the last three \(D,E,F\).
+For integers \(u,v,t\ge0\), require the increasing order of positions to be
+\begin{equation}\label{chain}
+ A\ U\ B\ V\ D\ C\ E\ F\ T ,
+\end{equation}
+where \(U,V,T\) are lists of the remaining positions of lengths \(u,v,t\),
+respectively. Thus \(d=u+v+t+3\). The prefix and suffix gap vectors,
+including the two exterior gaps, are
+\((0,u,v+1,t+2)\) and \((u+v+2,1,0,t)\).
+The example \(135289467\) has \((u,v,t)=(1,0,2)\).
+
+\begin{theorem}\label{main}
+For every pattern of the form \eqref{chain},
+\(a_1=1\) and \(a_2=(u+1)\binom{2t+2}{t}\).
+For \(j\ge3\), set \(N=(j-2)d+t+1-u\). Then
+\begin{equation}\label{factor}
+ \frac{a_j}{a_{j-1}}=\sum_{r=0}^u\binom{N+t+1+r}{t}
+ =\binom{N+t+u+2}{t+1}-\binom{N+t+1}{t+1}.
+\end{equation}
+In particular the factor is a polynomial in \(j\) of degree \(t\)
+with leading coefficient \((u+1)d^t/t!\).
+\end{theorem}
+
+\begin{proof}
+Subscripts index windows, so \(D_i,E_i,F_i\) are exactly
+\(A_{i+1},B_{i+1},C_{i+1}\). One window is a chain.
+For \(j\ge2\), every extension begins with
+\[
+ A_1\ U_1\ B_1\ V_1\ D_1\quad
+ \bigl(C_1\text{ interleaved with }U_2\bigr)\quad E_1 .
+\]
+Indeed, both lists end before \(E_1\), and the remaining positions
+of the first two windows follow \(E_1\). Later windows start in
+rank order at \(D_2,D_3,\ldots\), all above \(E_1\).
+The two lists have no other constraints between them.
+Write \(R_j\) for the order remaining after this segment. Then
+\(a_j=(u+1)e(R_j)\), where \(e\) counts linear extensions.
+The relations left from the first two windows are the chains
+\begin{equation}\label{res}
+ V_2\ D_2\ C_2\ E_2\ F_2\ T_2
+ \qquad\text{and}\qquad C_2\ T_1 .
+\end{equation}
+All later windows retain their full chains. For \(j=2\), after \(C_2\)
+we shuffle \(T_1\) with \(E_2 F_2 T_2\), giving the stated \(a_2\).
+
+For \(j\ge3\), the residual order of windows \(2,\ldots,j\) is a copy
+\(L\) of \(R_{j-1}\). Its size is
+\((j-1)d+3-(5+2u+v)=N\).
+Starting from \eqref{res}, first place \(V_2 D_2\).
+The constraints still to be satisfied are precisely
+\[
+ C_2<E_2,\quad U_3<E_2,\quad C_2<T_1,\quad E_2<L
+\]
+and the internal orders of the two lists and \(L\), where inequalities
+between blocks apply to every pair. To see this, window three begins
+\(D_2 U_3 E_2\) and continues \(V_3 D_3 F_2 E_3 F_3 T_3\).
+This continuation and \(F_2 T_2\) are exactly \eqref{res} shifted one
+window. Every vertex in them or in a later window follows \(E_2\).
+Conversely these constraints restore both chains in \eqref{res} and
+the full third window.
+
+Fix an extension of \(L\). If \(r\) members of \(U_3\) follow \(C_2\),
+the other \(u-r\) form the forced prefix before \(C_2\) after \(D_2\).
+After \(C_2\), shuffle \(T_1\) into the list consisting of those \(r\)
+members, then \(E_2\), then the fixed extension. This gives exactly
+\(\binom{N+t+1+r}{t}\) choices. Restriction recovers the extension,
+\(r\) and the shuffle. Summing and cancelling the common factor \(u+1\)
+proves \eqref{factor} by Pascal's identity. Each summand has leading
+term \(d^t j^t/t!\).
+\end{proof}
+
+\begin{corollary}[Square factors]\label{sq}
+For \(u=1,\ t=2\) and all \(v\ge0\), we have
+\(a_j=30\prod_{i=3}^j((i-2)d+5)^2\) for \(j\ge2\), including the empty
+product. For \(135289467\) the successive factor for \(j\ge3\) is
+\[
+ (6j-7)^2=121\binom{j-3}{0}+168\binom{j-3}{1}+72\binom{j-3}{2}.
+\]
+\end{corollary}
+\begin{proof}
+Here \(N=(j-2)d+2\), and
+\(\binom{N+3}{2}+\binom{N+4}{2}=(N+3)^2\).
+Iterate from \(a_2=30\). For \(d=6\) expand \((6(j-3)+11)^2\),
+taking \(\binom{n}{k}=0\) for \(0\le n<k\).
+\end{proof}
+
+\begin{corollary}[Power sequences and separators]
+For \(t=0\) we have \(a_j=(u+1)^{j-1}\).
+For every \(t\) and \(j\ge3\) the poset has a separator if and only if
+\(u>0\). Here a separator is comparable to all positions and has
+a nonchain on each side \cite[\S7, item~5, p.~47]{bks}.
+\end{corollary}
+\begin{proof}
+For \(t=0\) every summand is one and \(a_2=u+1\).
+Varying \(v\) gives infinitely many patterns for each base, as in
+\cite[\S7, item~9, p.~49]{bks}. The general power classification
+is due to \cite[Theorem~1, pp.~1--2]{power}.
+For \(u>0\), the incomparable lists \(C_1,U_2\) below \(E_1\) and
+\(C_2,U_3\) above it make \(E_1\) a separator.
+For \(u=0\) all positions through \(C_2\) form a chain below the rest.
+If \(t>0\), after \(C_2\) the nonempty list \(T_1\) is independent of
+the nonempty remainder, so no later position is comparable to all.
+If \(t=0\) there is just one extension and the poset is a chain.
+\end{proof}
+
+\section{Where the moment sequence starts}
+Part II \cite[(1.1), p.~2, and p.~43]{ii} asks for moments starting
+at one window and exhibits a failure for another pattern.
+In the square family the discrepancy is a negative mass at zero.
+
+\begin{corollary}
+Suppose \(u=1,\ t=2\). The sequence \((a_{n+1})_{n\ge0}\) has no
+representing positive measure on \(\mathbb R\).
+The normalized tail \((a_{n+2}/30)_{n\ge0}\) consists of the moments of
+\(d^2XY\) for independent unit-rate gamma variables of shape \(1+5/d\).
+\end{corollary}
+\begin{proof}
+Put \(b=5/d\). For shape \(s>0\) the density on \(x>0\) is
+\(x^{s-1}e^{-x}/\Gamma(s)\), giving moments
+\(\prod_{i=0}^{n-1}(s+i)\) by integration by parts. Thus
+Corollary~\ref{sq} gives the stated tail. For independent variables
+\(G,H\) of shape \(b\), put \(Z=d^2GH\). Since \(d^2b^2=25\),
+\(a_{n+1}=\tfrac65\mathbb E Z^n\) for \(n\ge1\), whereas \(a_1=1\).
+Positivity on polynomial squares would therefore imply
+\[
+ |p(0)|^2\le6\mathbb E |p(Z)|^2
+ \qquad\text{for every real polynomial }p.
+\]
+By continuity on the closure of the polynomials in \(L^2\) of this law
+and the Hilbert space representation theorem, some square-integrable
+\(h(Z)\) would satisfy \(\mathbb E[h(Z)p(Z)]=p(0)\).
+Then \(f(z)=\mathbb E[h(Z)\cos(z\sqrt Z)]\) is analytic for
+\(|\operatorname{Im}z|<1/d\). Indeed \(\sqrt Z\le d(G+H)/2\),
+so Cauchy--Schwarz and the gamma densities give an integrable
+exponential bound on each narrower strip. Its Taylor series at zero
+is the constant one by the polynomial identities. Hence \(f=1\)
+on the real line. Yet its average over \([0,R]\) tends to zero
+by dominated convergence, since
+\(\sin(R\sqrt Z)/(R\sqrt Z)\to0\) almost surely. This contradiction
+proves the claim.
+\end{proof}
+
+\paragraph{Verification.}
+For \(135289467\), the Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Product.lean\#L569}{\texttt{result}}
+proves both initial counts and the binomial recurrence.
+The \href{https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Core.lean\#L353}{core file}
+proves the square identity (\texttt{binomial\_factor}) and the residual
+count recurrence (\texttt{residual\_recurrence}). The family, iterated
+product and consequences have written proofs. Direct counts in the
+accompanying code check finite instances.
+
+\begin{thebibliography}{9}
+\bibitem{bks} N. Blitvi\'c, M. S. Kammoun and E. Steingr\'\i msson,
+\emph{Permutations, Pattern Covers, Posets and Positivity: Part I: Patterns
+and Posets}, 21 October 2026.
+\href{https://arxiv.org/abs/2610.29846v1}{arXiv:2610.29846v1}.
+\bibitem{ii} N. Blitvi\'c, M. S. Kammoun and E. Steingr\'\i msson,
+\emph{Permutations, Pattern Covers, Posets and Positivity, Part II:
+Regular Pattern Packings and Moment Sequences}, 9 November 2026.
+\href{https://arxiv.org/abs/2611.12829v1}{arXiv:2611.12829v1}.
+\bibitem{power} palvimaki, \href{https://github.com/palvimaki/permutation-power-classes/blob/f57e4125ff74f31037b7892e00a71e5053c2f2e1/paper.pdf}{\emph{Power sequences and delayed disagreement in consecutive permutation packings}}, 27 November 2026.
+\bibitem{schubr} S. Schubr, \emph{Rank transport, separators and product
+formulas for consecutive pattern packings}, 2nd ed., 3 December 2026.
+\href{https://doi.org/10.5281/zenodo.24793270}{doi:10.5281/zenodo.24793270}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

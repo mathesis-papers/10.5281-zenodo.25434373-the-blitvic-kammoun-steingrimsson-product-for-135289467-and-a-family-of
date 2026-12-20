@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66757,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "3760cc0c5ba3242a523faa203982d2b1b19eb2082d401bfbb3248b396f1bd4a8",
+      "sha256": "3760cc0c5ba3242a523faa203982d2b1b19eb2082d401bfbb3248b396f1bd4a8"
+    },
+    "source": {
+      "bytes": 7606,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "1a5545cd72a728d102898c35a82239ef2096178de6c70e33f0ad269fb1d82ded",
+      "sha256": "1a5545cd72a728d102898c35a82239ef2096178de6c70e33f0ad269fb1d82ded"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove the product formula reported from data by Blitvić, Kammoun and Steingrímsson (arXiv:2610.29846v1, §7, item 10, p. 49) by counting two shuffles that give the factor (6j−7)² for j≥3 in overlap-three packings of 135289467. Three gap lengths give a family of polynomial factors. In the square case, deleting the first count is necessary and sufficient for a moment representation on the real line.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "425d66aa32a00998b2ace6764f3ab1f4656e4747",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Product.lean#L569"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66757,
+      "sha256": "3760cc0c5ba3242a523faa203982d2b1b19eb2082d401bfbb3248b396f1bd4a8",
+      "url": "/api/v1/collected-papers/bks10-product/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T01:07:26.645238479Z",
+    "record": "bks10-product",
+    "repository_name": "10.5281-zenodo.25434373-the-blitvic-kammoun-steingrimsson-product-for-135289467-and-a-family-of",
+    "source": {
+      "bytes": 7606,
+      "sha256": "1a5545cd72a728d102898c35a82239ef2096178de6c70e33f0ad269fb1d82ded",
+      "url": "/api/v1/collected-papers/bks10-product/files/source?version=2"
+    },
+    "title": "The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T01:07:26.645238479Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "bks10-product"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "bks10-product",
+  "revision": 2,
+  "problem_ids": [
+    "bks10-product"
+  ],
+  "topic": "Enumeration of prescribed consecutive permutation pattern packings",
+  "title": "The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove the product formula reported from data by Blitvić, Kammoun and Steingrímsson (arXiv:2610.29846v1, §7, item 10, p. 49) by counting two shuffles that give the factor (6j−7)² for j≥3 in overlap-three packings of 135289467. Three gap lengths give a family of polynomial factors. In the square case, deleting the first count is necessary and sufficient for a moment representation on the real line.",
+  "summary": "The fixed pattern has initial counts 1 and 30. Lean proves the two counts, the binomial recurrence and the square identity. Written proofs give the three-parameter product, a separator criterion and the exact start of a gamma-product moment law.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/425d66aa32a00998b2ace6764f3ab1f4656e4747/D5/S3/Combinatorics/Permutation/BlitvicKammounSteingrimsson135289467Product.lean#L569"
+}
