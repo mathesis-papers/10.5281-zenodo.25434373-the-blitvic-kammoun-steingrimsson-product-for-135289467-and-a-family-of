@@ -5,13 +5,15 @@
 We prove the product formula reported from data by Blitvić, Kammoun and Steingrímsson (arXiv:2610.29846v1, §7, item 10, p. 49) by counting two shuffles that give the factor (6j−7)² for j≥3 in overlap-three packings of 135289467. Three gap lengths give a family of polynomial factors. In the square case, deleting the first count is necessary and sufficient for a moment representation on the real line.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25434374](https://doi.org/10.5281/zenodo.25434374)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25434373](https://doi.org/10.5281/zenodo.25434373)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [bks10-product](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bks10-product?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/bks10-product?version=2
+Haobo Ma, Wenlin Zhang (2026). The Blitvić–Kammoun–Steingrímsson product for 135289467 and a family of packing counts. Mathesis, version 2. https://doi.org/10.5281/zenodo.25434374
 
 ## Statement progress
 
